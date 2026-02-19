@@ -436,18 +436,4 @@ If you have questions or need clarification on the usage of this project structu
 
 Thank you for your understanding and cooperation.
 
-## Author
-
-This project is created and maintained by:
-
-**Fiyaz Hussain**  
-_Software Engineer and Team Lead_  
-724.One
-
-https://724.one/fiyaz-hussain/
-
----
-
-_Feel free to reach out if you have any questions or need assistance with the project._
-
 _Happy coding!_
